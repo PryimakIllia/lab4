@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "customerId": 0,
+    "customer": {
+      "id": 1,
+      "fullName": "Jan Kowalski",
+      "isVip": false,
+      "email": null,
+      "notes": null,
+      "orders": []
+    },
+    "items": [
+      {
+        "id": 0,
+        "productId": 0,
+        "orderId": 0,
+        "product": {
+          "id": 1,
+          "name": "Shure SM7B",
+          "price": 1899,
+          "category": "Audio",
+          "stock": 0
+        },
+        "order": null,
+        "quantity": 1,
+        "unitPrice": 0,
+        "totalPrice": 0
+      },
+      {
+        "id": 0,
+        "productId": 0,
+        "orderId": 0,
+        "product": {
+          "id": 2,
+          "name": "Kabel XLR",
+          "price": 50,
+          "category": "Audio",
+          "stock": 0
+        },
+        "order": null,
+        "quantity": 2,
+        "unitPrice": 0,
+        "totalPrice": 0
+      }
+    ],
+    "status": 1,
+    "internalNote": "SECRET",
+    "notes": null,
+    "totalAmount": 0
+  },
+  {
+    "id": 2,
+    "customerId": 0,
+    "customer": {
+      "id": 2,
+      "fullName": "Anna Nowak",
+      "isVip": true,
+      "email": null,
+      "notes": null,
+      "orders": []
+    },
+    "items": [
+      {
+        "id": 0,
+        "productId": 0,
+        "orderId": 0,
+        "product": {
+          "id": 3,
+          "name": "Monitor 27\"",
+          "price": 1200,
+          "category": "Electronics",
+          "stock": 0
+        },
+        "order": null,
+        "quantity": 1,
+        "unitPrice": 0,
+        "totalPrice": 0
+      }
+    ],
+    "status": 1,
+    "internalNote": "SECRET",
+    "notes": null,
+    "totalAmount": 0
+  }
+]

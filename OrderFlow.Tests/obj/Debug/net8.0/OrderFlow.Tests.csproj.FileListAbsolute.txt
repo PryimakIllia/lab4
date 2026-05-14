@@ -1,0 +1,6 @@
+C:\Users\Student\Downloads\lab4-main\lab4-main\lab4-main\lab3-main\lab3-main\Zajecia1-lab3\Zajecia1-lab3\OrderFlow.Tests\obj\Debug\net8.0\OrderFlow.Tests.csproj.AssemblyReference.cache
+C:\Users\Student\Downloads\lab4-main\lab4-main\lab4-main\lab3-main\lab3-main\Zajecia1-lab3\Zajecia1-lab3\OrderFlow.Tests\obj\Debug\net8.0\OrderFlow.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Downloads\lab4-main\lab4-main\lab4-main\lab3-main\lab3-main\Zajecia1-lab3\Zajecia1-lab3\OrderFlow.Tests\obj\Debug\net8.0\OrderFlow.Tests.AssemblyInfoInputs.cache
+C:\Users\Student\Downloads\lab4-main\lab4-main\lab4-main\lab3-main\lab3-main\Zajecia1-lab3\Zajecia1-lab3\OrderFlow.Tests\obj\Debug\net8.0\OrderFlow.Tests.AssemblyInfo.cs
+C:\Users\Student\Downloads\lab4-main\lab4-main\lab4-main\lab3-main\lab3-main\Zajecia1-lab3\Zajecia1-lab3\OrderFlow.Tests\obj\Debug\net8.0\OrderFlow.Tests.csproj.CoreCompileInputs.cache
+C:\Users\Student\Downloads\lab4-main\lab4-main\lab4-main\lab3-main\lab3-main\Zajecia1-lab3\Zajecia1-lab3\OrderFlow.Tests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_OrderFlow.Tests

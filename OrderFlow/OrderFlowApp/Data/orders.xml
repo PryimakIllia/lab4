@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfOrder xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Order>
+    <Id>1</Id>
+    <CustomerId>0</CustomerId>
+    <Customer>
+      <Id>1</Id>
+      <FullName>Jan Kowalski</FullName>
+      <IsVip>false</IsVip>
+      <Orders />
+    </Customer>
+    <Items>
+      <OrderItem>
+        <Id>0</Id>
+        <ProductId>0</ProductId>
+        <OrderId>0</OrderId>
+        <Product>
+          <Id>1</Id>
+          <Name>Shure SM7B</Name>
+          <Price>1899</Price>
+          <Category>Audio</Category>
+          <Stock>0</Stock>
+        </Product>
+        <Quantity>1</Quantity>
+        <UnitPrice>0</UnitPrice>
+      </OrderItem>
+      <OrderItem>
+        <Id>0</Id>
+        <ProductId>0</ProductId>
+        <OrderId>0</OrderId>
+        <Product>
+          <Id>2</Id>
+          <Name>Kabel XLR</Name>
+          <Price>50</Price>
+          <Category>Audio</Category>
+          <Stock>0</Stock>
+        </Product>
+        <Quantity>2</Quantity>
+        <UnitPrice>0</UnitPrice>
+      </OrderItem>
+    </Items>
+    <Status>Validated</Status>
+    <InternalNote>SECRET</InternalNote>
+  </Order>
+  <Order>
+    <Id>2</Id>
+    <CustomerId>0</CustomerId>
+    <Customer>
+      <Id>2</Id>
+      <FullName>Anna Nowak</FullName>
+      <IsVip>true</IsVip>
+      <Orders />
+    </Customer>
+    <Items>
+      <OrderItem>
+        <Id>0</Id>
+        <ProductId>0</ProductId>
+        <OrderId>0</OrderId>
+        <Product>
+          <Id>3</Id>
+          <Name>Monitor 27"</Name>
+          <Price>1200</Price>
+          <Category>Electronics</Category>
+          <Stock>0</Stock>
+        </Product>
+        <Quantity>1</Quantity>
+        <UnitPrice>0</UnitPrice>
+      </OrderItem>
+    </Items>
+    <Status>Validated</Status>
+    <InternalNote>SECRET</InternalNote>
+  </Order>
+  <Order>
+    <Id>3</Id>
+    <CustomerId>0</CustomerId>
+    <Customer>
+      <Id>3</Id>
+      <FullName>Piotr Zielinski</FullName>
+      <IsVip>false</IsVip>
+      <Orders />
+    </Customer>
+    <Items>
+      <OrderItem>
+        <Id>0</Id>
+        <ProductId>0</ProductId>
+        <OrderId>0</OrderId>
+        <Product>
+          <Id>4</Id>
+          <Name>Klawiatura mechaniczna</Name>
+          <Price>300</Price>
+          <Category>Electronics</Category>
+          <Stock>0</Stock>
+        </Product>
+        <Quantity>2</Quantity>
+        <UnitPrice>0</UnitPrice>
+      </OrderItem>
+    </Items>
+    <Status>Validated</Status>
+    <InternalNote>SECRET</InternalNote>
+  </Order>
+  <Order>
+    <Id>4</Id>
+    <CustomerId>0</CustomerId>
+    <Customer>
+      <Id>2</Id>
+      <FullName>Anna Nowak</FullName>
+      <IsVip>true</IsVip>
+      <Orders />
+    </Customer>
+    <Items>
+      <OrderItem>
+        <Id>0</Id>
+        <ProductId>0</ProductId>
+        <OrderId>0</OrderId>
+        <Product>
+          <Id>5</Id>
+          <Name>Biurko</Name>
+          <Price>800</Price>
+          <Category>Furniture</Category>
+          <Stock>0</Stock>
+        </Product>
+        <Quantity>1</Quantity>
+        <UnitPrice>0</UnitPrice>
+      </OrderItem>
+    </Items>
+    <Status>Validated</Status>
+    <InternalNote>SECRET</InternalNote>
+  </Order>
+  <Order>
+    <Id>5</Id>
+    <CustomerId>0</CustomerId>
+    <Customer>
+      <Id>4</Id>
+      <FullName>Ola Wisniewska</FullName>
+      <IsVip>false</IsVip>
+      <Orders />
+    </Customer>
+    <Items>
+      <OrderItem>
+        <Id>0</Id>
+        <ProductId>0</ProductId>
+        <OrderId>0</OrderId>
+        <Product>
+          <Id>2</Id>
+          <Name>Kabel XLR</Name>
+          <Price>50</Price>
+          <Category>Audio</Category>
+          <Stock>0</Stock>
+        </Product>
+        <Quantity>5</Quantity>
+        <UnitPrice>0</UnitPrice>
+      </OrderItem>
+    </Items>
+    <Status>Validated</Status>
+    <InternalNote>SECRET</InternalNote>
+  </Order>
+  <Order>
+    <Id>6</Id>
+    <CustomerId>0</CustomerId>
+    <Customer>
+      <Id>1</Id>
+      <FullName>Jan Kowalski</FullName>
+      <IsVip>false</IsVip>
+      <Orders />
+    </Customer>
+    <Items>
+      <OrderItem>
+        <Id>0</Id>
+        <ProductId>0</ProductId>
+        <OrderId>0</OrderId>
+        <Product>
+          <Id>3</Id>
+          <Name>Monitor 27"</Name>
+          <Price>1200</Price>
+          <Category>Electronics</Category>
+          <Stock>0</Stock>
+        </Product>
+        <Quantity>2</Quantity>
+        <UnitPrice>0</UnitPrice>
+      </OrderItem>
+      <OrderItem>
+        <Id>0</Id>
+        <ProductId>0</ProductId>
+        <OrderId>0</OrderId>
+        <Product>
+          <Id>4</Id>
+          <Name>Klawiatura mechaniczna</Name>
+          <Price>300</Price>
+          <Category>Electronics</Category>
+          <Stock>0</Stock>
+        </Product>
+        <Quantity>1</Quantity>
+        <UnitPrice>0</UnitPrice>
+      </OrderItem>
+    </Items>
+    <Status>Validated</Status>
+    <InternalNote>SECRET</InternalNote>
+  </Order>
+</ArrayOfOrder>

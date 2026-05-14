@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<report generated="2026-04-30T19:16:00.4877146+02:00">
+  <summary totalOrders="6" totalRevenue="0" />
+  <byStatus>
+    <status name="Validated" count="6" revenue="0" />
+  </byStatus>
+  <byCustomer>
+    <customer id="1" name="Jan Kowalski" isVip="false">
+      <orderCount>2</orderCount>
+      <totalSpent>0</totalSpent>
+      <orders>
+        <orderRef id="1" total="0" />
+        <orderRef id="6" total="0" />
+      </orders>
+    </customer>
+    <customer id="2" name="Anna Nowak" isVip="true">
+      <orderCount>2</orderCount>
+      <totalSpent>0</totalSpent>
+      <orders>
+        <orderRef id="2" total="0" />
+        <orderRef id="4" total="0" />
+      </orders>
+    </customer>
+    <customer id="3" name="Piotr Zielinski" isVip="false">
+      <orderCount>1</orderCount>
+      <totalSpent>0</totalSpent>
+      <orders>
+        <orderRef id="3" total="0" />
+      </orders>
+    </customer>
+    <customer id="4" name="Ola Wisniewska" isVip="false">
+      <orderCount>1</orderCount>
+      <totalSpent>0</totalSpent>
+      <orders>
+        <orderRef id="5" total="0" />
+      </orders>
+    </customer>
+  </byCustomer>
+</report>
